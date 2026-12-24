@@ -1,0 +1,12 @@
+/build/
+/Land-Ownership-*.zip
+.vs/
+__pycache__/
+*.pyc
+*.dll
+*.exe
+*.exp
+*.ilk
+*.lib
+*.obj
+*.pdb

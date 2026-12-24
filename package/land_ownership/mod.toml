@@ -1,0 +1,8 @@
+name = "Land Ownership"
+version = "0.1.41"
+description = "Author parcels, trade land, and set rules for unauthorized earthwork in single-player sites."
+loader = "4.1.1"
+game = ["8bc760ee0dcf"]
+needs = ["land_ownership.dll"]
+
+
